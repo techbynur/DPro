@@ -1,0 +1,18 @@
+{
+  "name": "dpro",
+  "version": "1.5.0",
+  "private": true,
+  "description": "DPro \u2013 \u0985\u09ab\u09b2\u09be\u0987\u09a8 \u0997\u09cd\u09b0\u09be\u09ab\u09bf\u0995 \u09a1\u09bf\u099c\u09be\u0987\u09a8 \u09b8\u09cd\u099f\u09c1\u09a1\u09bf\u0993",
+  "scripts": {
+    "sync": "cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/core": "^6.2.0",
+    "@capacitor/filesystem": "^6.0.0",
+    "@capacitor/share": "^6.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.2.0"
+  }
+}

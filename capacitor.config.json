@@ -1,0 +1,12 @@
+{
+  "appId": "com.dpro.studio",
+  "appName": "DPro",
+  "webDir": "www",
+  "backgroundColor": "#12101c",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}
